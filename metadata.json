@@ -1,0 +1,6 @@
+{
+  "name": "Wang AI Video Maker",
+  "description": "AI video generator app supporting Text-to-Video, Image-to-Video, Hindi and English prompts, multiple aspect ratios, AI background music, MP4 export, and an offline My Videos gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

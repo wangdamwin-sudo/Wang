@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Wang AI Video Maker</string>
+    <string name="tab_create">Create</string>
+    <string name="tab_my_videos">My Videos</string>
+    <string name="cd_app_logo">Wang AI Video Maker emblem</string>
+    <string name="cd_language_toggle">Switch between English and Hindi</string>
+    <string name="cd_backend_settings">Backend server settings</string>
+    <string name="cd_selected_frame">Selected reference image for video generation</string>
+    <string name="cd_studio_banner">Dark AI cinema studio banner</string>
+    <string name="cd_empty_studio">No generated videos illustration</string>
+    <string name="cd_play_video">Play generated video</string>
+    <string name="cd_delete_video">Delete video</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_dismiss_error">Dismiss error message</string>
+    <string name="cd_profile_photo">Open creator profile and change profile photo</string>
+</resources>
